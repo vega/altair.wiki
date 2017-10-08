@@ -26,3 +26,7 @@ If you are planning on joining us, please add your name here:
 
 ## Agenda
 
+Please add points of possible work or discussion to help us set an agenda.
+
+* Overview of Vega-Lite 2.0.
+* API design of Altair 2.0 (based on Vega-Lite 2.0).
