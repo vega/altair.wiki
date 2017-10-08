@@ -9,9 +9,13 @@ The purpose of this event is to bring together folks who are either already work
 The hackathon will be at the UW eScience Institute:
 
 http://escience.washington.edu/about-us/visit-us/
+TODO: How to find the room
 
-### Parking details
-* Add details here
+#### Parking
+* TODO: Add details here
+
+#### Public Transportation
+* TODO: Add details here
 
 ## Attendees
 
@@ -36,3 +40,6 @@ Please add points of possible work or discussion to help us set an agenda.
 * API design of Altair 2.0 (based on Vega-Lite 2.0)
 * Creating videos that bridge between concise documentation and functional charts
 * Testing documentation
+
+## Resources
+* https://github.com/altair-viz/
