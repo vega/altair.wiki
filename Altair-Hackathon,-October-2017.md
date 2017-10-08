@@ -10,6 +10,9 @@ The hackathon will be at the UW eScience Institute:
 
 http://escience.washington.edu/about-us/visit-us/
 
+### Parking details
+* Add details here
+
 ## Attendees
 
 If you are planning on joining us, please add your name here:
@@ -18,6 +21,7 @@ If you are planning on joining us, please add your name here:
 * Jake VanderPlas
 * Saul Shanabrook
 * Craig Citro
+* Margie Roswell
 
 ## Schedule
 
@@ -28,5 +32,7 @@ If you are planning on joining us, please add your name here:
 
 Please add points of possible work or discussion to help us set an agenda.
 
-* Overview of Vega-Lite 2.0.
-* API design of Altair 2.0 (based on Vega-Lite 2.0).
+* Overview of Vega-Lite 2.0
+* API design of Altair 2.0 (based on Vega-Lite 2.0)
+* Creating videos that bridge between concise documentation and functional charts
+* Testing documentation
