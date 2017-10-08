@@ -9,6 +9,7 @@ The purpose of this event is to bring together folks who are either already work
 The hackathon will be at the UW eScience Institute:
 
 http://escience.washington.edu/about-us/visit-us/
+
 TODO: How to find the room
 
 #### Parking
