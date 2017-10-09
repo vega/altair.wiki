@@ -41,6 +41,7 @@ Please add points of possible work or discussion to help us set an agenda.
 * Finish code-generation framework for Vega-Lite 2.0
 * Explore using the Altair code generation framework to wrap Vega
 * Creating videos that bridge between concise documentation and functional charts
+* Remove node-js dependency for website
 * Testing documentation
 
 ## Resources
