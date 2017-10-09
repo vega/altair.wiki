@@ -6,17 +6,14 @@ The purpose of this event is to bring together folks who are either already work
 
 ## Venue
 
-The hackathon will be at the UW eScience Institute:
+The hackathon will take place at the UW eScience Institute, on the sixth floor of the [Physics/Astronomy Tower](http://www.washington.edu/maps/#!/pat) (for more details, see http://escience.washington.edu/about-us/visit-us/). We will be in the meeting room: exit the elevator, turn left, and look for the large glass doors.
 
-http://escience.washington.edu/about-us/visit-us/
-
-TODO: How to find the room
-
-#### Parking
-* TODO: Add details here
+#### Parking Information
+* [UW Visitor Parking Information](https://facilities.uw.edu/transportation/parking-daily-visitor)
 
 #### Public Transportation
-* TODO: Add details here
+* The building is a 10 minute walk from the Link Light Rail [University of Washington Station](https://www.google.com/maps/place/University+of+Washington+Station/@47.6498128,-122.3037817,15z/data=!4m2!3m1!1s0x0:0x2a5b4b6f98dddc9c?sa=X&ved=0ahUKEwjErcaM5-PWAhUni1QKHSHuDLkQ_BIIfDAK)
+* There are also many bus lines that run near the building from around the region; transit directions on Google Maps are a useful way to plan bus trips.
 
 ## Attendees
 
@@ -39,6 +36,8 @@ Please add points of possible work or discussion to help us set an agenda.
 
 * Overview of Vega-Lite 2.0
 * API design of Altair 2.0 (based on Vega-Lite 2.0)
+* Finish code-generation framework for Vega-Lite 2.0
+* Explore using the Altair code generation framework to wrap Vega
 * Creating videos that bridge between concise documentation and functional charts
 * Testing documentation
 
