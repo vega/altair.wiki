@@ -6,14 +6,16 @@ The purpose of this event is to bring together folks who are either already work
 
 ## Venue
 
-The hackathon will take place at the UW eScience Institute, on the sixth floor of the [Physics/Astronomy Tower](http://www.washington.edu/maps/#!/pat) (for more details, see http://escience.washington.edu/about-us/visit-us/). We will be in the meeting room: exit the elevator, turn left, and look for the large glass doors.
+The hackathon will take place at the UW eScience Institute, on the sixth floor of the [Physics/Astronomy Tower](http://www.washington.edu/maps/#!/pat) (for more details, see http://escience.washington.edu/about-us/visit-us/).
+
+The hackathon will take place in the meeting room: when you exit the elevator, turn left, and look for the large glass doors.
 
 #### Parking Information
 * [UW Visitor Parking Information](https://facilities.uw.edu/transportation/parking-daily-visitor)
 
 #### Public Transportation
-* The building is a 10 minute walk from the Link Light Rail [University of Washington Station](https://www.google.com/maps/place/University+of+Washington+Station/@47.6498128,-122.3037817,15z/data=!4m2!3m1!1s0x0:0x2a5b4b6f98dddc9c?sa=X&ved=0ahUKEwjErcaM5-PWAhUni1QKHSHuDLkQ_BIIfDAK)
-* There are also many bus lines that run near the building from around the region; transit directions on Google Maps are a useful way to plan bus trips.
+* The building is a 10 minute walk from the Link Light Rail [University of Washington Station](https://www.google.com/maps/place/University+of+Washington+Station/@47.6498128,-122.3037817,15z/data=!4m2!3m1!1s0x0:0x2a5b4b6f98dddc9c?sa=X&ved=0ahUKEwjErcaM5-PWAhUni1QKHSHuDLkQ_BIIfDAK).
+* There are also many bus lines that run near the building from around the region; transit directions on Google Maps are a useful way to plan car-free trips.
 
 ## Attendees
 
