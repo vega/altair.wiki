@@ -47,4 +47,6 @@ Please add points of possible work or discussion to help us set an agenda.
 * Testing documentation
 
 ## Resources
+
+* https://vega.github.io/vega-lite/
 * https://github.com/altair-viz/
