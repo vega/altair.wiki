@@ -14,8 +14,9 @@ The hackathon will take place in the meeting room: when you exit the elevator, t
 * [UW Visitor Parking Information](https://facilities.uw.edu/transportation/parking-daily-visitor)
 
 #### Public Transportation
-* The building is a 10 minute walk from the Link Light Rail [University of Washington Station](https://www.google.com/maps/place/University+of+Washington+Station/@47.6498128,-122.3037817,15z/data=!4m2!3m1!1s0x0:0x2a5b4b6f98dddc9c?sa=X&ved=0ahUKEwjErcaM5-PWAhUni1QKHSHuDLkQ_BIIfDAK).
+* The building is a 10 minute walk from the Link Light Rail [University of Washington Station](https://www.google.com/maps/place/University+of+Washington+Station/@47.6498128,-122.3037817,15z/data=!4m2!3m1!1s0x0:0x2a5b4b6f98dddc9c?sa=X&ved=0ahUKEwjErcaM5-PWAhUni1QKHSHuDLkQ_BIIfDAK). The light rail goes directly from SeaTac Airport or downtown Seattle to UW.
 * There are also many bus lines that run near the building from around the region; transit directions on Google Maps are a useful way to plan car-free trips.
+* Visitors from outside Seattle may want to get an [ORCA Card](https://orcacard.com/ERG-Seattle/p1_001.do). These can be used for light rail, bus, or ferry, and may be obtained from vending machines at any Link light rail station.
 
 ## Attendees
 
@@ -26,6 +27,7 @@ If you are planning on joining us, please add your name here:
 * Saul Shanabrook
 * Craig Citro
 * Margie Roswell
+* Christopher Setzer
 
 ## Schedule
 
