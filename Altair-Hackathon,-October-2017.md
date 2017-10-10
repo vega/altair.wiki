@@ -28,6 +28,7 @@ If you are planning on joining us, please add your name here:
 * Craig Citro
 * Margie Roswell
 * Christopher Setzer
+* Jeffrey Heer
 * Dominik Moritz
 * Kanit Ham Wongsuphasawat
 
