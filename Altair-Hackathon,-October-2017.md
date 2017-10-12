@@ -44,7 +44,7 @@ Please add points of possible work or discussion to help us set an agenda.
 * Overview of Vega-Lite 2.0
 * API design of Altair 2.0 (based on Vega-Lite 2.0)
 * Finish code-generation framework for Vega-Lite 2.0
-* More automated way to systematically generate/documentation Vega-Lite/Altair
+* More automated way to systematically generate documentation for Vega-Lite/Altair
 * Explore using the Altair code generation framework to wrap Vega
 * Creating videos that bridge between concise documentation and functional charts
 * Remove node-js dependency for website
