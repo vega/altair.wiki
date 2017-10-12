@@ -31,6 +31,7 @@ If you are planning on joining us, please add your name here:
 * Jeffrey Heer
 * Dominik Moritz
 * Kanit Ham Wongsuphasawat
+* Thomas Johnson
 
 ## Schedule
 
