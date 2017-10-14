@@ -51,6 +51,8 @@ Please add points of possible work or discussion to help us set an agenda.
 * Remove node-js dependency for website
 * Testing documentation
 
+Healthy Lunch run (if possible?) to Jujubeet, 4915 25th Ave NE, Seattle, WA 98105... Via Uber or Lyft (Expensive, but healthy)
+
 ## Resources
 
 * https://vega.github.io/vega-lite/
