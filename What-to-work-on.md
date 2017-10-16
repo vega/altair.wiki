@@ -1,36 +1,36 @@
 ## 1.2 Release
 
-* Altair compatible with Jupyter Lab
+* Altair compatible with Jupyter Lab (brian)
 * Tasks
   * Docs
-  * Warnings for misspelled and missing columns
+  * Warnings for misspelled and missing columns (brian)
 
-## Bokeh Plot Generation
+## Bokeh Plot Generation (chris, thomas)
 
 * Use headless chrome/firefox to generate PNGs/PDFswithout node
 
 ## 2.0 Release
 
 * Bang head against bugs (jake)
-* Spec out Python code for the new Vega-Lite 2 examples
-* Mime type rendering for Vega-Lite with named data sources (brian and dom)
+* Spec out Python code for the new Vega-Lite 2 examples (thomas, kayur, ham)
+* Mime type rendering for Vega-Lite with named data sources (brian, dom)
 
-## Docs
+## Docs (margie)
 
 * What should go in the docs for creating complicated figures?
-* What examples should be at the top?
-* Heuristics for better code generation
-* Apply the Vega-Lite style to Sphynx
-  * More accessible website
+* What examples should be at the top? (saul)
+* Heuristics for better code generation (saul, jake)
+* Apply the Vega-Lite style to Sphynx (chris)
+  * More accessible website (margie)
 * Interactive notebooks
 
 ## Logo
 
 ## Misc
 
-* Propose PyCon tutorial -
+* Propose PyCon tutorial (margie)
   * Deadline is November 24, 2017; Tutorials will be PyCon 2018 tutorials will be held May 9-10 at the Huntington Convention Center in Cleveland, OH.
   * https://us.pycon.org/2018/speaking/
   * https://us.pycon.org/2018/speaking/tutorials/
 * JOSS paper
-* Mailing list
+* Mailing list (margie)
