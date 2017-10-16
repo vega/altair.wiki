@@ -33,4 +33,4 @@
   * https://us.pycon.org/2018/speaking/
   * https://us.pycon.org/2018/speaking/tutorials/
 * JOSS paper
-
+* Mailing list
