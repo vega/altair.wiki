@@ -33,6 +33,6 @@ https://altair-viz.github.io/API.html
 
   ```$.definitions[*].properties[*].['$ref']```
 
- or fiter by anyOf
+   or fiter by presence of 'anyOf'
 
   ```$.definitions[*].properties.[?(@.anyOf)]```
