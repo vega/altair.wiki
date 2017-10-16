@@ -1,10 +1,15 @@
 https://altair-viz.github.io/API.html
 
-Vega-Lite
+## Vega-Lite
+
 - Website with tutorials, docs, examples: https://vega.github.io/vega-lite/
 - Online editor: vega.github.io/editor
 
-JSON Schema
+## Vega
+
+- https://vega.github.io/vega
+
+## JSON Schema
 
 - for Version 1
   - https://github.com/altair-viz/altair/blob/master/altair/v1/schema/vega-lite-schema.json
