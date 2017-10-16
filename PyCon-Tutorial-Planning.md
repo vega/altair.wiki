@@ -1,8 +1,8 @@
 Everything here is draft... Converting from the description to actual text, so it'll be a mix for a while.
 
 Deadline is November 24, 2017; Tutorials will be PyCon 2018 tutorials will be held May 9-10 at the Huntington Convention Center in Cleveland, OH.
-https://us.pycon.org/2018/speaking/
-https://us.pycon.org/2018/speaking/tutorials/
+* https://us.pycon.org/2018/speaking/
+* https://us.pycon.org/2018/speaking/tutorials/
 
 
 ## Title
