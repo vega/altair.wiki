@@ -20,7 +20,7 @@
 * Spec out Python code for the new Vega-Lite 2 examples (thomas, kayur, ham)
 * Mime type rendering for Vega-Lite with named data sources (brian, dom)
 
-## Docs (margie)
+## Docs (margie, zach)
 
 * What should go in the docs for creating complicated figures?
 * What examples should be at the top? (saul)
@@ -29,7 +29,7 @@
   * More accessible website (margie)
 * Interactive notebooks
 
-## Logo
+## Logo (kayur, brian)
 
 ## Misc
 
