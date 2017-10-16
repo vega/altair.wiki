@@ -20,4 +20,8 @@ https://altair-viz.github.io/API.html
   - https://code.tutsplus.com/tutorials/validating-data-with-json-schema-part-1--cms-25343
   - https://code.tutsplus.com/tutorials/validating-data-with-json-schema-part-2--cms-25640
   - http://queirozf.com/entries/json-schema-examples
-  - JSONPATH Expression Tester: https://jsonpath.curiousconcept.com/
+
+#### JSONPATH Expression Tester
+- https://jsonpath.curiousconcept.com/
+For instance, to get all the property descriptions:
+  ```$.definitions[*].properties[*].description```
