@@ -27,7 +27,8 @@
 ## Misc
 
 * Propose PyCon tutorial -
-  * Deadline is November 24, 2017
+  * Deadline is November 24, 2017; Tutorials will be PyCon 2018 tutorials will be held May 9-10 at the Huntington Convention Center in Cleveland, OH.
   * https://us.pycon.org/2018/speaking/
+  * https://us.pycon.org/2018/speaking/tutorials/
 * JOSS paper
 
