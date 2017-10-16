@@ -21,6 +21,7 @@
 * What examples should be at the top?
 * Heuristics for better code generation
 * Apply the Vega-Lite style to Sphynx
+  * More accessible website
 * Interactive notebooks
 
 ## Logo
