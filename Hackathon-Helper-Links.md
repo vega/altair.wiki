@@ -1,5 +1,8 @@
 https://altair-viz.github.io/API.html
 
+## New email group
+* https://groups.google.com/forum/#!forum/altair-viz
+
 ## Vega-Lite
 
 - Website with tutorials, docs, examples: https://vega.github.io/vega-lite/
