@@ -12,6 +12,7 @@
 ## Migrate Data to Quilt
 
 * Better management of data
+* Related: https://specs.frictionlessdata.io/
 
 ## 2.0 Release
 
