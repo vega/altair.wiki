@@ -24,10 +24,13 @@ https://altair-viz.github.io/API.html
 #### JSONPATH Expression Tester
 - https://jsonpath.curiousconcept.com/
 
-  For instance, to get all the property descriptions:
+  For instance
+  to get all the property descriptions:
 
   ```$.definitions[*].properties[*].description```
  
    or all the references (keys that start with '$' are referenced with single quotation marks and bracket notation)
 
   ```$.definitions[*].properties[*].['$ref']```
+ or fiter by anyOf
+  ```$.definitions[*].properties.[?(@.anyOf)]```
