@@ -41,3 +41,7 @@ https://altair-viz.github.io/API.html
 ## Java-Script Syntax
 
 https://github.com/vega/vega-lite/issues/2280
+
+## Altair docs
+
+https://github.com/altair-viz/altair/tree/master/doc
