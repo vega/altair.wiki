@@ -28,6 +28,6 @@ https://altair-viz.github.io/API.html
 
   ```$.definitions[*].properties[*].description```
  
-   or
+   or all the references (keys that start with '$' are referenced with single quotation marks and bracket notation)
 
   ```$.definitions[*].properties[*].['$ref']```
