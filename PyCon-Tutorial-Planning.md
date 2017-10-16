@@ -7,7 +7,7 @@ Deadline is November 24, 2017; Tutorials will be PyCon 2018 tutorials will be he
 
 ## Title
 
-***Give your tutorial a name that accurately describes the tutorial's focus to potential students.***
+*Give your tutorial a name that accurately describes the tutorial's focus to potential students.*
 
 ## Description
 
