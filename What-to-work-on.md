@@ -17,7 +17,9 @@
 ## 2.0 Release
 
 * Bang head against bugs (jake)
-* Spec out Python code for the new Vega-Lite 2 examples (thomas, kayur, ham). Here is a google docs link to start with: https://docs.google.com/document/d/13M9M5veqQHZg2e2hbGU5U6CLmqMHao13rJYmgja6GDo/edit?usp=sharing
+* Spec out Python code for the new Vega-Lite 2 examples (thomas, kayur, ham). Here are some google docs with works in progress.
+    - [thomas](https://docs.google.com/document/d/13M9M5veqQHZg2e2hbGU5U6CLmqMHao13rJYmgja6GDo/edit?usp=sharing)
+    - [kayur](https://docs.google.com/document/d/1ZfuBtLQGIWCa-r4eOHAUNpvDcHach28MR9nIU1b8uQ8/edit?usp=sharing)
 * Mime type rendering for Vega-Lite with named data sources (brian, dom)
 
 ## Docs (margie, zach)
