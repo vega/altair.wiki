@@ -19,7 +19,7 @@
 
 * What should go in the docs for creating complicated figures?
 * What examples should be at the top?
-* heuristics for better code generation. 
+* Heuristics for better code generation
 * Apply the Vega-Lite style to Sphynx
 * Interactive notebooks
 
