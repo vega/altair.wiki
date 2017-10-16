@@ -13,6 +13,7 @@
 
 * Bang head against bugs (jake)
 * Spec out Python code for the new Vega-Lite 2 examples
+* Mime type rendering for Vega-Lite with named data sources (brian and dom)
 
 ## Docs
 
