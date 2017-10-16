@@ -20,6 +20,12 @@
 * What examples should be at the top?
 * heuristics for better code generation. 
 * Apply the Vega-Lite style to Sphynx
+* Interactive notebooks
 
 ## Logo
+
+## Misc
+
+* Propose Pycon tutorial
+* JOSS paper
 
