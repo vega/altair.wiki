@@ -28,6 +28,6 @@ https://altair-viz.github.io/API.html
 
   ```$.definitions[*].properties[*].description```
  
- or
+   or
 
   ```$.definitions[*].properties[*].['$ref']```
