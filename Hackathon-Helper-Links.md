@@ -36,3 +36,8 @@ https://altair-viz.github.io/API.html
    or fiter by presence of 'anyOf'
 
   ```$.definitions[*].properties.[?(@.anyOf)]```
+
+
+## Java-Script Syntax
+
+https://github.com/vega/vega-lite/issues/2280
