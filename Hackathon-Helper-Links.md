@@ -41,7 +41,7 @@ https://altair-viz.github.io/API.html
   ```$.definitions[*].properties.[?(@.anyOf)]```
 
 
-## Java-Script Syntax
+## JavaScript Syntax
 
 https://github.com/vega/vega-lite/issues/2280
 
