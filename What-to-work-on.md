@@ -9,6 +9,10 @@
 
 * Use headless chrome/firefox to generate PNGs/PDFswithout node
 
+## Migrate Data to Quilt
+
+* Better management of data
+
 ## 2.0 Release
 
 * Bang head against bugs (jake)
