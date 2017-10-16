@@ -53,7 +53,7 @@ Previous experience: tell us what experience you have in the subject, in activit
 
 Biography: You'll be asked to enter your biography when you register on this site and that information will be made public. Here, you may wish to include more information for reviewers to complement information about your Previous Experience.
 
-Miscellaneous Notes About Proposals and Tutorials
+## Miscellaneous Notes About Proposals and Tutorials
 
 Here are some notes about the proposal, selection, and delivery process for tutorials.
 
