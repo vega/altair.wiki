@@ -3,7 +3,7 @@ https://altair-viz.github.io/API.html
 ## Vega-Lite
 
 - Website with tutorials, docs, examples: https://vega.github.io/vega-lite/
-- Online editor: vega.github.io/editor
+- Online editor: https://vega.github.io/editor/#/
 
 ## Vega
 
