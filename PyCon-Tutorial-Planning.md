@@ -1,14 +1,19 @@
 Everything here is draft... Converting from the description to actual text, so it'll be a mix for a while.
 
-Title
+Deadline is November 24, 2017; Tutorials will be PyCon 2018 tutorials will be held May 9-10 at the Huntington Convention Center in Cleveland, OH.
+https://us.pycon.org/2018/speaking/
+https://us.pycon.org/2018/speaking/tutorials/
+
+
+## Title
 
 Give your tutorial a name that accurately describes the tutorial's focus to potential students.
 
-Description
+## Description
 
 A high-level description of the tutorial, limited to 400 characters.
 
-Abstract
+## Abstract
 
 Try to include the following to help participants decide if the tutorial is a good match for them:
 
@@ -24,11 +29,11 @@ They help ensure students arrive with the software they need to take the tutoria
 
 Any information you're providing to reviewers (such as tutorial format or outline) that potential students will also want to know to help them decide if this tutorial is a good match for them.
 
-Audience Level
+## Audience Level
 
 At what level of Python and other topic-specific experience or expertise is the tutorial aiming for? We realize this may be too narrow for a tutorial, for example if the tutorial is aimed at Experienced programmers but Novices to Python, but give it your best shot. If this field doesn't work well, be sure to include a note in the Additional Notes section, and you may also wish to add to your Description or Abstract.
 
-Additional Notes
+## Additional Notes
 
 This is the one section that is for the reviewers' benefit only and will not be published in the PyCon guide. In this section, you should include information that you think would be helpful to assist reviewers in deciding which tutorials to accept, based on both the subject being taught and the ability of the teacher. The following information should be included:
 
