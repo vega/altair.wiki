@@ -26,6 +26,8 @@
 
 ## Misc
 
-* Propose Pycon tutorial
+* Propose PyCon tutorial -
+  * Deadline is November 24, 2017
+  * https://us.pycon.org/2018/speaking/
 * JOSS paper
 
