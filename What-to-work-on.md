@@ -40,4 +40,4 @@
   * https://us.pycon.org/2018/speaking/
   * https://us.pycon.org/2018/speaking/tutorials/
 * JOSS paper
-* Mailing list (margie)
+* Mailing list (margie) - created at https://groups.google.com/forum/#!forum/altair-viz
