@@ -35,7 +35,7 @@
 
 ## Misc
 
-* Propose PyCon tutorial (margie)
+* Propose PyCon tutorial (margie) - created draft for Jake to take from there, at https://github.com/altair-viz/altair/wiki/PyCon-Tutorial-Planning
   * Deadline is November 24, 2017; Tutorials will be PyCon 2018 tutorials will be held May 9-10 at the Huntington Convention Center in Cleveland, OH.
   * https://us.pycon.org/2018/speaking/
   * https://us.pycon.org/2018/speaking/tutorials/
