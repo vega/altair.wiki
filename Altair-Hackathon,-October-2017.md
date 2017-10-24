@@ -60,3 +60,4 @@ Healthy Lunch run (if possible?) to Jujubeet, 4915 25th Ave NE, Seattle, WA 9810
 * https://github.com/altair-viz/
 * https://github.com/altair-viz/altair/wiki/Hackathon-Helper-Links
 * Slack: https://vega-js.slack.com/
+* https://github.com/altair-viz/altair/issues/367 (the Hackathon thread)
