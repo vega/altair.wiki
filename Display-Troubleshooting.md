@@ -7,6 +7,7 @@ As of 2/23/2018, the display only seems to work with JupyterLab, and only if the
 1. Install the latest version of JupyterLab:
 
    ```
+   $ conda install jupyterlab  # if you don't have it installed
    $ conda update jupyterlab
    ```
 
@@ -16,4 +17,10 @@ As of 2/23/2018, the display only seems to work with JupyterLab, and only if the
    jupyter labextension install @jupyterlab/vega3-extension
    ```
 
-3. Run Jupyterlab, and Altair chart objects should display graphically, rather than just a simple text repr.
+3. Run Jupyterlab:
+
+   ```
+   $ jupyter lab
+   ```
+ 
+   now any Altair chart object you create should display graphically, rather than just a simple text repr.
